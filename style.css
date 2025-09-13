@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+  width:90%;    
+  margin: 0 auto ;
+}
+
+header{
+  background: #F3D7B7;
+  height: 800px;
+  width: 100%;
+  padding-top: 22px;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul{
+  list-style-type: none;
+  display: flex;
+  gap: 50px;
+}
+
+
+ul li a {
+  font-family: Roboto;
+font-size: 12px;
+font-weight: 700;
+line-height: 14.06px;
+letter-spacing: 1px;
+  color: black;
+  text-decoration: none ;
+
+}
+
+
+.hero{
+  display: flex;
+  margin-top: 130px;
+  gap: 145px;
+  
+}
+
+
+.left h1 {
+  font-family: Roboto;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 75px;
+  text-align: left;
+   color: black;  
+   width: 447px ;
+}
+
+
+.left p {
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  
+}
+
+.hero button {
+  text-transform: uppercase;
+  border: none;
+  border-radius: 100px;
+  background-color: #0A775F;
+  color: white;
+  padding: 16px  24px;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 18.75px;
+  letter-spacing: 1px;
+  
+  
+
+}
+
+
+.right{
+  position: relative;
+}
+
+
+.hero-first-img{
+  position: absolute;
+  top: -100px;
+  left: -100px;
+}
+
+
+
+.hero-second-img-2{
+justify-content: space-around;
+}
+
+
+
+.text{
+  margin-top: 300px;
+  text-align: center;
+
+}
+
+.kopi{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 64px;
+  font-family: Roboto;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 56.25px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  justify-content: space-between;
+   padding: 60px;
+
+  
+
+}
+
+
+
+.kopi{
+  font-family: Roboto;
+font-size: 18px;
+font-weight: 400;
+line-height: 30px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+
+  
+
+}
+.ong{
+  
+  display: flex;
+  align-items: start;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 24px;
+
+
+
+
+}
+.ong>h3{
+  font-family: Roboto;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 56.25px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+footer{
+  display: flex;
+  align-items: center;
+  background-color: #F3D7B7 ;
+  height: 100px;
+
+}
+
+
+
+
+.main-2{
+  background: #C99B67;
+    height: 400px;
+}
+
+.hero-second-img-4{
+  position: absolute;
+  font-family: Roboto;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+top: -200px;
+right: 40px;
+
+
+
+  
+}
+
+
+.main-2p{
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+
+
+
+} 
+
+
